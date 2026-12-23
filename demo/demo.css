@@ -1,0 +1,5 @@
+.demo-bar { background: #1f4e45; color: #fff; font: 500 14px/1.4 Poppins, system-ui, sans-serif; padding: 8px 16px; text-align: center; margin: 0; }
+.demo-bar a { color: #ffd24d; text-decoration: underline; }
+.demo-toast { position: fixed; z-index: 9999; left: 50%; bottom: 88px; transform: translateX(-50%); max-width: calc(100vw - 32px); background: #222; color: #fff; padding: 10px 16px; border-radius: 10px; font: 500 14px/1.4 Poppins, system-ui, sans-serif; }
+/* The menu of the app is fixed at the top on wide screens */
+@media (min-width: 900px) { .demo-app { position: fixed; z-index: 50; left: 0; right: 0; bottom: 0; } }
