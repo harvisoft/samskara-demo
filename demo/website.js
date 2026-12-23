@@ -8,6 +8,22 @@
   bar.append(Object.assign(document.createElement('a'), { href: `${root}/app/`, textContent: 'Open the member app' }));
   document.body.prepend(bar);
 
+  // Nothing that somebody types leaves the browser
+  document.addEventListener(
+    'submit',
+    (event) => {
+      if (event.target.method !== 'post') return;
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      document.querySelector('.demo-toast')?.remove();
+      const box = Object.assign(document.createElement('p'), { className: 'demo-toast', textContent: 'Only a demo: the form is not sent.' });
+      box.setAttribute('role', 'status');
+      document.body.append(box);
+      setTimeout(() => box.remove(), 5000);
+    },
+    true,
+  );
+
   let index = null;
   const find = async (words) => {
     index ??= fetch(`${root}/demo/search.json`).then((answer) => answer.json());
