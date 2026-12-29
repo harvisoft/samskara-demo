@@ -3,13 +3,18 @@
   const root = document.currentScript.dataset.root;
   const original = window.fetch.bind(window);
   const loaded = original(`${root}/demo/api.json`).then((answer) => answer.json());
-  let loggedIn = true;
+  // Starts on the login page. The login lasts until the tab is closed
+  let loggedIn = sessionStorage.getItem('demo-login') === '1';
+  if (!loggedIn && /^(#\/?)?$/.test(location.hash)) history.replaceState(history.state, '', '#/login');
   let number = 900000;
 
   const bar = document.createElement('p');
   bar.className = 'demo-bar demo-app';
   bar.setAttribute('role', 'note');
-  bar.append('Demo with invented people. Nothing is saved. ');
+  const hint = document.createElement('span');
+  const explain = () => (hint.textContent = loggedIn ? 'Demo with invented people. Nothing is saved. ' : 'Demo: log in with any made-up email and password. Nothing is sent. ');
+  explain();
+  bar.append(hint);
   bar.append(Object.assign(document.createElement('a'), { href: `${root}/`, textContent: 'To the website' }));
   document.body.prepend(bar);
   const toast = (text) => {
@@ -81,6 +86,8 @@
     const person = { id: me.id, name: me.name, photo: null, icon: me.icon };
     if (path === '/session') {
       loggedIn = method !== 'DELETE';
+      sessionStorage.setItem('demo-login', loggedIn ? '1' : '0');
+      explain();
       return loggedIn ? answer(200, me) : answer(204);
     }
     if (path === '/members/search' || path === '/mentions/search') {
