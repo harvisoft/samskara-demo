@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:https://app.samskara-germany.de/web/
+BEGIN:VEVENT
+DTSTAMP:20261223T170556Z
+CREATED:20261222T224549Z
+LAST-MODIFIED:20261222T224549Z
+UID:event181020266b2bff749e7860.69870537
+DTSTART:20261018T160000Z
+DTEND:20261018T173000Z
+LOCATION:Google Meet
+SUMMARY:Malayalam Movies: Starter PAck
+DESCRIPTION:We all have that one non-Malayali friend who says „suggest a good
+ Malayalam movie“Let’s finally make THE list.Join us for a quick
+ discussion where we decide – what is the perfect Mollywood Starter Pack
+ for beginners?18th Oct | 6 PMMeeting link:
+ https://example.org/
+END:VEVENT
+END:VCALENDAR

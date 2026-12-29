@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:https://app.samskara-germany.de/web/
+BEGIN:VEVENT
+DTSTAMP:20261223T170556Z
+CREATED:20261222T224549Z
+LAST-MODIFIED:20261222T224549Z
+UID:event150320266b2bff746c6f15.76389997
+DTSTART:20260315T173000Z
+DTEND:20260315T183000Z
+LOCATION:Google Meet
+SUMMARY:Movies Round Table 2025: A Conversation for Film Lovers
+DESCRIPTION:Love movies? Love talking about them even more? Join us for the Movies
+ Round Table 2025 hosted by Movie club Samskara Germany\, where movie lovers
+ come together to discuss the films that shaped the cinematic experience of
+ 2025. Date: 15 March 2025Time: 6:30 pmVenue: OnlineFrom storytelling and
+ performances to direction and memorable moments—let’s share our
+ perspectives and celebrate cinema together!No language barriers\, all are
+ welcome. Meeting Link: https://example.org/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Page not found – Samskara Germany Demo</title>
+    <script>
+      // The website was at the root before: forward its old links
+      const path = location.pathname.slice(''.length);
+      if (!/^\/(web|app|review)(\/|$)/.test(path)) location.replace(`/web${path}${location.search}${location.hash}`);
+    </script>
+  </head>
+  <body>
+    <h1>Page not found</h1>
+    <p>Demo: <a href="/app/">member app</a> · <a href="/web/">website</a></p>
+  </body>
+</html>
